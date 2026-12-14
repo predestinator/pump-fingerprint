@@ -1,0 +1,54 @@
+{
+ "model_accuracy_unseen_pumps": 0.997,
+ "confusion_rows_true_cols_pred": [
+  [
+   120,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   120,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   120,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   120,
+   0
+  ],
+  [
+   2,
+   0,
+   0,
+   0,
+   118
+  ]
+ ],
+ "classes": [
+  "healthy",
+  "dry_run",
+  "air_lock",
+  "choked",
+  "capacitor"
+ ],
+ "cutoff_catches_dry_runs": "120/120",
+ "cutoff_false_dry_run_alarms_by_true_class": {
+  "healthy": 0,
+  "air_lock": 108,
+  "choked": 14,
+  "capacitor": 0
+ }
+}
