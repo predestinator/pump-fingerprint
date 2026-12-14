@@ -2,7 +2,7 @@
 
 At my family's house in Kopargaon the municipal water comes once a week, at about 4:40 in the morning, and a borewell is the backup. The pumps that move that water usually die the same few ways: they run dry, they air-lock, the inlet chokes, or the start capacitor weakens. You find out when the motor burns.
 
-The water controller I built for the house already cuts a pump off when its current drops, which is what most dry-run protectors do. That rule can't tell a dry run from an air lock or a choked inlet, because all three pull less current, and it never notices a weak capacitor, which pulls more. Each of them needs a different fix.
+The water controller I'm building for the house cuts a pump off when its current drops, which is what most dry-run protectors do. That rule can't tell a dry run from an air lock or a choked inlet, because all three pull less current, and it never notices a weak capacitor, which pulls more. Each of them needs a different fix.
 
 This repo is the groundwork for a CircuitDigest IoT & AI Inference Design Challenge entry. It checks the idea on simulated pumps before the hardware arrives: does the shape of the current trace in the first minute tell these faults apart, and is the model small enough for a microcontroller?
 
